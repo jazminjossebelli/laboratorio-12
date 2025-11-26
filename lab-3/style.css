@@ -1,0 +1,14 @@
+.grid-container {
+    display: grid;
+    justify-content: space-evenly;
+    grid-template-columns: 50px 50px 50px;
+    gap: 10px;
+    background-color: #ff0000;
+    padding: 10px;
+}
+.grid-container > div {
+    background-color:  rgba(133, 168, 142, 0.8);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 30px;  
+}

@@ -1,0 +1,16 @@
+.grid-container {
+    display: grid;
+    grid-template-columns: auto auto auto auto auto auto;
+    gap: 10px;
+    background-color: #061109;
+    padding: 10px;
+}
+.grid-container > div {
+    background-color:  rgba(64, 226, 15, 0.8);
+    text-align: center;
+    padding: 20px 0;
+    font-size: 30px;  
+}
+.item1 {
+    grid-row: 1 / 4;
+}
